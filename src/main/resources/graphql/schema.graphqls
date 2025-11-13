@@ -1,0 +1,24 @@
+type Query{
+    findAllEtudiants:[Etudiant]
+    findEtudiantById(id:Int):Etudiant
+}
+type Mutation{
+    addEtudiant(etidiantDTO:EtudiantDTO):Etudiant
+}
+
+type Etudiant{
+    id:Int
+    nom:String
+    prenom:String
+    genre:Genre
+}
+input EtudiantDTO{
+    id:Int
+    nom:String
+    prenom:String
+    genre:Genre
+}
+enum Genre{
+    Homme,
+    Femme
+}
